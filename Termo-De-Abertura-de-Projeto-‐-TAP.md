@@ -111,4 +111,90 @@ https://docs.google.com/document/d/1lQaGfBtVbOsTmnq_gVNblZCgvGlOXSnHT-CY8zYP1pk/
 https://docs.google.com/document/d/1wIVbv6fRNBoGExqkuXdFABhzacfhntlcdd_w2M6toxU/edit?usp=sharing
 
 
+#### Observações:
+Refere-se a implementação futuras caso as entregas sejam feitas com antecedência e haja tempo adicional.
+
+## Equipe do Projeto
+
+| Nome| Principais Responsabilidades     | Nivel de Autoridade
+| :-------- | :------- | :------------------------- | 
+| Davi de Almeida | Back-End | Médio |
+|Gabriel Cavalcante | Back-End|Médio
+|Sidney Aragão |Mobile | Médio| 
+| Yuri Silva| Front-End |Médio |
+| Pedro Henrique| Banco de Dados|  Médio| 
+
+
+### Observações 
+Todos serão responsaveis pelo conjunto de funcionalidades do projeto, porém cada integrante da equipe será especialista no que foi previamente dito na tabela acima.
+
+## Gerente do Projeto
+
+Haverá um processo onde o gerente de projetos irá mudar conforme mudam as sprints. 
+
+Gerente Atual: Sidney Campos Aragão. 24/03/2026
+
+## Patrocinadores
+Professores: Jpão Meyer, Fernando Leonid, Marcel Teixeira, Yuri Komuta
+
+## Premissas e Restrições
+
+### Premissas 
+- O Projeto deve ser desenvolvido dentro do prazo de 3 meses
+- As tecnologias devem ser (JavaScript, Node.js, Banco de Dados Relacional, etc) são suficientes para atender os requisitos.
+- Os usuários terão acesso á plataforma via dispositivos móveis e web
+- Colaboração ativa entre os membros da equipe
+
+### Restrições
+- O recursos financeiros não podem ser ultrapassados
+
+
+## Entregaveis
+
+- [ ] TAP (Termo de Abertura de Projetos)
+- [ ] Documento de Requisitos Funcionais e Não Funcionais
+- [ ] Protótipos de Baixa Fidelidade
+- [ ] Protótipos de Alta Fidelidade
+- [ ] Protótipo da Interface (UI/UX)
+- [ ] Modelagem do Banco de Dados
+- [ ] API Back-End funcional
+- [ ] Documentação Swagger
+- [ ] Aplicação Mobile/Web funcional
+- [ ] Sistema de autenticação de usuários
+- [ ] Módulo de usuários
+- [ ] Módulo de criação e gerenciamento de eventos
+- [ ] Módulo de contratação de artistas
+- [ ] Testes de Software
+- [ ] Documentação final do projeto
+
+
+## Marcos
+
+| Marcos                                      | Previsão   | Revisão   |
+|---------------------------------------------|-----------|-----------|
+| Apresentação Pitch                          | 02/03/2026 | 13/03/2026 |
+| Protótipo de Baixa Fidelidade               | 09/03/2026 | 13/03/2026 |
+| TAP                                         | 27/03/2026 | 31/03/2026 |
+| Levantamento de Não Requisitos Funcionais   | 27/03/2026 | 31/03/2026 |
+| Levantamento de Requisitos Funcionais       | 27/03/2026 | 31/03/2026 |
+| Protótipo de Alta Fidelidade                | 27/03/2026 | 31/03/2026 |
+
+## Riscos
+
+- Atraso no cronograma devido à complexidade do sistema
+- Dificuldade na integração entre front-end, back-end e banco de dados
+- Falta de experiência da equipe em determinadas tecnologias
+- Problemas de comunicação entre os integrantes
+- Mudanças de escopo durante o desenvolvimento
+- Falhas técnicas ou perda de dados durante o desenvolvimento
+
+
+## Planos para Mitigação
+- Reuniões semanais de alinhamento
+- Divisão clara de tarefas
+- Uso de versionamento (Git/GitHub)
+- Backup frequente do projeto
+- Priorização das funcionalidades essenciais
+
+## Fluxo de Caixa do Projeto
 
