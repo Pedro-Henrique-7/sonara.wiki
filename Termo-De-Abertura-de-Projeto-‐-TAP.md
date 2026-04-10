@@ -10,7 +10,7 @@ Termo de Abertura de Projeto - SONARA
 | Versão | Data     | Autor | Nota de Revisão
 | :-------- | :------- | :------------------------- | :---------|
 | 1.0 | 17/03/2026 | Sidney Campos Aragão | Criação e edição do documento|
-|x | x|  x| x|
+|1.1 | 10/04/2026| Pedro Henrique Oliveira da Silva| Edição do documento| 
 |x |x | x | x|
 | x| x |x |x|
 | x| x|  x| x|
@@ -68,8 +68,6 @@ Após o acesso ao sistema, serão apresentadas três opções de funcionalidades
 
 ### &nbsp;Usuário Comum:
 - Visualizar eventos disponíveis na plataforma.
-- Ingressar/cancelar inscrição em eventos.
-- Seguir outros artistas*¹.
 - Agendar/Favoritar eventos (apenas usuários com login).
 
 ### &nbsp;Artista:
