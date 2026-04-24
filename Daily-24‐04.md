@@ -1,6 +1,4 @@
-# Daily — Registro Formal
-
-**Observação:** Esta é a primeira daily documentada formalmente. As anteriores ocorreram de forma informal.
+# Daily 
 
 ---
 
